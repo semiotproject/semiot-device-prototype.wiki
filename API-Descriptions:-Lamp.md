@@ -93,6 +93,30 @@ Below bodies of responses to requests to the given URLs are presented, including
        "semiot:forDevice": "coap://1.1.1.1/",
        "semiot:forProcess": "coap://1.1.1.1/lighting"
      }
-   }
+   },
+  "hydra:supportedOperation": {
+    "hydra:method": "POST",
+    "hydra:expects": [
+      {
+        "@type": "semiot:Command",
+        "semiot:forProcess": "coap://1.1.1.1/lighting",
+        "semiot:forDevice": "coap://1.1.1.1/",
+        "rdfs:label": {
+          "@language": "en",
+          "@value": "Switch On"
+        }
+      },
+      {
+        "@type": "semiot:Command",
+        "semiot:forProcess": "coap://1.1.1.1/lighting",
+        "semiot:forDevice": "coap"://1.1.1.1/",
+        "rdfs:label": {
+          "@language": "en",
+          "@value": "Switch Off"
+        }
+      }
+    ],
+    "hydra:returns": "semiot:CommandResult"
+  }
 }
 ```
