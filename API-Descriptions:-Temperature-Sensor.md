@@ -45,6 +45,10 @@ Below bodies of responses to requests to the given URLs are presented, including
       "@id": "doc:TempDevice",
       "@type": "ssn:Device",
       "semiot:hasPrototype": "http://example.com/prototypes/TempDevice",
+      "hydra:supportedProperty": {
+        "hydra:property": "schema:location",
+        "hydra:writable": "true"
+      }
     },
     {
       "@id": "doc:latestProcessOutput",
