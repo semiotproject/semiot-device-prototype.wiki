@@ -17,11 +17,11 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@type": "doc:LampDevice",
   "rdfs:label": "Lamp",
   "dcterms:identifier": "e9704afee1cf69a25b38fbc927ed7da9f0c23ac2"
-  "doc:latestCommandResult": "/lighting",
   "schema:location": {
     "@type": "schema:Place",
     "rdfs:label": "1010"
   },
+  "semiot:supportedProcess": "/lighting",
   "hydra:supportedOperation": {
     "hydra:method": "PUT",
     "expects": "doc:LampDevice",
@@ -53,6 +53,7 @@ Below bodies of responses to requests to the given URLs are presented, including
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "dcterms": "http://purl.org/dc/terms/",
     "semiot": "https://w3id.org/semiot/ontologies/semiot#",
+    "semiot-command": "https://w3id.org/semiot/ontologies/semiot/command#",
     "hydra": "http://www.w3.org/ns/hydra/core#"
   },
   "@id": "apidoc:ApiDocumentation",
@@ -98,14 +99,14 @@ Below bodies of responses to requests to the given URLs are presented, including
     "hydra:method": "POST",
     "hydra:expects": [
       {
-        "@type": "semiot:Command",
+        "@type": "semiot-command:OnCommand",
         "rdfs:label": {
           "@language": "en",
           "@value": "Switch On"
         }
       },
       {
-        "@type": "semiot:Command",
+        "@type": "semiot-command:OffCommand",
         "rdfs:label": {
           "@language": "en",
           "@value": "Switch Off"
