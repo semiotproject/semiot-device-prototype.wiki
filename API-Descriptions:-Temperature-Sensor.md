@@ -7,7 +7,6 @@ Below bodies of responses to requests to the given URLs are presented, including
 - `/doc`
   * `rt` = `http://www.w3.org/ns/hydra/core#apiDocumentation`
 - `/sensetemp`
-  * `rt` = `` (?)
 
 ## GET `/`
 
