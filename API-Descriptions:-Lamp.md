@@ -1,6 +1,6 @@
 Below bodies of responses to requests to the given URLs are presented, including the .well-known/core URL.
 
-## GET `/.well-known/core`
+## Response to GET `/.well-known/core`
 
 - `/`
   * `rt` = `coap://1.1.1.1/doc#LampDevice`
@@ -8,7 +8,7 @@ Below bodies of responses to requests to the given URLs are presented, including
   * `rt` = `http://www.w3.org/ns/hydra/core#apiDocumentation`
 - `/lighting`
 
-## GET `/`
+## Response to GET `/`
 
 ```
 {
@@ -30,7 +30,20 @@ Below bodies of responses to requests to the given URLs are presented, including
 }
 ```
 
-## GET `/doc`
+## PUT Request to `/`
+
+```
+{
+  "@context": "coap://1.1.1.1/doc#",
+  "@type": "doc:LampDevice",
+  "schema:location": {
+    "@type": "schema:Place",
+    "rdfs:label": "301"
+  }
+}
+```
+
+## Response to GET `/doc`
 
 ```
 {
@@ -65,7 +78,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 }
 ```
 
-## GET `/lighting`
+## Response to GET `/lighting`
 
 ```
 {
