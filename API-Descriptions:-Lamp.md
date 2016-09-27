@@ -88,29 +88,18 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@type": "http://example.com/prototypes/LampDevice#Lighting",
   "doc:latestCommandResult": {
      "@type": "semiot:CommandResult",
-     "semiot:hasDateTime": "2015-...",
      "semiot:isResultOf": {
-       "@type": "semiot-command:On",
-       "semiot:forDevice": "coap://1.1.1.1/",
-       "semiot:forProcess": "coap://1.1.1.1/lighting"
+       "@type": "semiot-command:OnCommand"
      }
    },
   "hydra:supportedOperation": {
     "hydra:method": "POST",
     "hydra:expects": [
       {
-        "@type": "semiot-command:OnCommand",
-        "rdfs:label": {
-          "@language": "en",
-          "@value": "Switch On"
-        }
+        "@type": "semiot-command:OnCommand"
       },
       {
-        "@type": "semiot-command:OffCommand",
-        "rdfs:label": {
-          "@language": "en",
-          "@value": "Switch Off"
-        }
+        "@type": "semiot-command:OffCommand"
       }
     ],
     "hydra:returns": "semiot:CommandResult"
