@@ -21,7 +21,7 @@ Below bodies of responses to requests to the given URLs are presented, including
   "semiot:supportedProcess": "/sensetemp",
   "schema:location": {
     "@type": "schema:Place",
-    ...
+    "rdfs:label": "1010"
   }
 }
 ```
