@@ -1,6 +1,6 @@
 Below bodies of responses to requests to the given URLs are presented, including the `.well-known/core` URL.
 
-## GET `/.well-known/core`
+## Response to GET `/.well-known/core`
 
 - `/`
   * `rt` = `coap://1.1.1.1/doc#TempDevice`
@@ -8,7 +8,7 @@ Below bodies of responses to requests to the given URLs are presented, including
   * `rt` = `http://www.w3.org/ns/hydra/core#apiDocumentation`
 - `/sensetemp`
 
-## GET `/`
+## Response to GET `/`
 
 ```
 {
@@ -25,7 +25,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 }
 ```
 
-## GET `/doc`
+## Response to GET `/doc`
 
 ```
   "@context": {
@@ -60,7 +60,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 }
 ```
 
-## GET `/sensetemp`
+## Response to GET `/sensetemp`
 
 ```
 {
