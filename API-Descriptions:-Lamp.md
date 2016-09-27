@@ -99,8 +99,6 @@ Below bodies of responses to requests to the given URLs are presented, including
     "hydra:expects": [
       {
         "@type": "semiot:Command",
-        "semiot:forProcess": "coap://1.1.1.1/lighting",
-        "semiot:forDevice": "coap://1.1.1.1/",
         "rdfs:label": {
           "@language": "en",
           "@value": "Switch On"
@@ -108,8 +106,6 @@ Below bodies of responses to requests to the given URLs are presented, including
       },
       {
         "@type": "semiot:Command",
-        "semiot:forProcess": "coap://1.1.1.1/lighting",
-        "semiot:forDevice": "coap"://1.1.1.1/",
         "rdfs:label": {
           "@language": "en",
           "@value": "Switch Off"
