@@ -28,6 +28,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 ## Response to GET `/doc`
 
 ```
+{
   "@context": {
     "doc": "coap://1.1.1.1/doc#",
     "qudt": "http://qudt.org/schema/qudt#",
