@@ -30,6 +30,8 @@ Below bodies of responses to requests to the given URLs are presented, including
 ```
   "@context": {
     "doc": "coap://1.1.1.1/doc#",
+    "qudt": "http://qudt.org/schema/qudt#",
+    "qudt-quantity": "http://qudt.org/vocab/quantity#",
     "ssn": "http://purl.oclc.org/NET/ssnx/ssn#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "dcterms": "http://purl.org/dc/terms/",
