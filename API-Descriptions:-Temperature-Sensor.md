@@ -16,8 +16,8 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@id": "coap://1.1.1.1/",
   "@type": "coap://1.1.1.1/doc#TempDevice",
   "dcterms:identifier": "e9704afee1cf69a25b38fbc927ed7da9f0c23ac2",
-  "rdfs:label": "Temperature Sensor",
-  "semiot:supportedProcess": "/sensetemp",
+  "rdfs:label": "Temperature Device",
+  "semiot:supportedProcess": "coap://1.1.1.1/sensetemp",
   "schema:location": {
     "@type": "schema:Place",
     "rdfs:label": "1010"
@@ -69,12 +69,12 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@type": "http://example.com/prototypes/TempDevice#SensingTemp",
   "doc:latestProcessOutput": {
      "@type": ["semiot:ProcessOutput", "ssn:Observation"],
-     "ssn:observationResultTime": "2015-...",
-     "ssn:observationResult": {
+       "ssn:observationResult": {
        "ssn:hasValue": {
          "qudt:quantityValue": "13.1"
        }
-     }
+     },
+     "ssn:observedProperty": "qudt-quantity:ThermodynamicTemperature"
    }
 }
 ```
