@@ -23,7 +23,7 @@ Below bodies of responses to requests to the given URLs are presented, including
     "ssn:hasValue": {
       "@type": "schema:QuantitativeValue",
       "schema:value": "15.6",
-      "schema:unitCode": ""
+      "schema:unitCode": "CEL"
     }
   }
 }
