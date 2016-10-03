@@ -59,7 +59,8 @@ Below bodies of responses to requests to the given URLs are presented, including
       "rdfs:domain": "doc:TempDevice",
       "rdfs:range": {
         "@id": "doc:TemperatureObservation",
-        "@type": "ssn:Observation",
+        "@type": "hydra:Class",
+        "rdfs:subClassOf": "ssn:Observation",
         "rdfs:label": "Temperature (C)",
         "hydra:supportedProperty": {
           "hydra:property": "ssn:hasValue",
