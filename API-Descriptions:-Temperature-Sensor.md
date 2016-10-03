@@ -46,6 +46,10 @@ Below bodies of responses to requests to the given URLs are presented, including
       "hydra:supportedProperty": {
         "hydra:property": "schema:location",
         "hydra:writable": "true"
+      },
+      "hydra:supportedProperty": {
+        "hydra:property": "rdfs:label",
+        "hydra:writable": "false"
       }
     },
     {
