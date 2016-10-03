@@ -75,22 +75,3 @@ Below bodies of responses to requests to the given URLs are presented, including
   ]
 }
 ```
-
-## Response to GET `/sensetemp`
-
-```
-{
-  "@context": "coap://1.1.1.1/doc#",
-  "@id": "coap://1.1.1.1/sensetemp",
-  "@type": "http://example.com/prototypes/TempDevice#SensingTemp",
-  "doc:latestProcessOutput": {
-     "@type": ["semiot:ProcessOutput", "ssn:Observation"],
-       "ssn:observationResult": {
-       "ssn:hasValue": {
-         "qudt:quantityValue": "13.1"
-       }
-     },
-     "ssn:observedProperty": "qudt-quantity:ThermodynamicTemperature"
-   }
-}
-```
