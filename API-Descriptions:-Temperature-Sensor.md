@@ -56,7 +56,6 @@ Below bodies of responses to requests to the given URLs are presented, including
     {
       "@id": "doc:temperature",
       "@type": "hydra:Link",
-      "rdfs:domain": "doc:TempDevice",
       "rdfs:range": {
         "@id": "doc:TemperatureObservation",
         "@type": "hydra:Class",
