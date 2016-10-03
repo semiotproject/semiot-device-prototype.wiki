@@ -22,12 +22,12 @@ Below bodies of responses to requests to the given URLs are presented, including
 }
 ```
 
-## Response to GET `/doc`
+## Response to GET `http://external/doc`
 
 ```
 {
   "@context": {
-    "doc": "coap://1.1.1.1/doc#",
+    "doc": "http://external/doc#",
     "qudt": "http://qudt.org/schema/qudt#",
     "qudt-quantity": "http://qudt.org/vocab/quantity#",
     "ssn": "http://purl.oclc.org/NET/ssnx/ssn#",
