@@ -9,7 +9,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 ```
 {
-  "@context": "coap://external/doc#",
+  "@context": "http://external/doc#",
   "@id": "coap://1.1.1.1/",
   "@type": "doc:LampDevice",
   "rdfs:label": "Lamp",
@@ -26,7 +26,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 ```
 {
-  "@context": "coap://external/doc#",
+  "@context": "http://external/doc#",
   "@type": "doc:LampDevice",
   "schema:location": {
     "@type": "schema:Place",
@@ -47,7 +47,7 @@ Below bodies of responses to requests to the given URLs are presented, including
     "semiot": "https://w3id.org/semiot/ontologies/semiot#",
     "hydra": "http://www.w3.org/ns/hydra/core#"
   },
-  "@id": "doc:ApiDocumentation",
+  "@id": "http://external/doc#ApiDocumentation",
   "@type": "hydra:ApiDocumentation",
   "hydra:supportedClass": [
     {
@@ -102,7 +102,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 ```
 {
-  "@context": "coap://external/doc#",
+  "@context": "http://external/doc#",
   "@type": "doc:TurnOff",
   "actionStatus": "CompletedActionStatus"
 }
@@ -110,7 +110,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 ```
 {
-  "@context": "coap://external/doc#",
+  "@context": "http://external/doc#",
   "@type": "doc:TurnOn",
   "actionStatus": "CompletedActionStatus",
   "brightness": "73"
@@ -121,14 +121,14 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 ```
 {
-  "@context": "coap://external/doc#",
+  "@context": "http://external/doc#",
   "@type": "doc:TurnOff"
 }
 ```
 
 ```
 {
-  "@context": "coap://external/doc#",
+  "@context": "http://external/doc#",
   "@type": "doc:TurnOn"  
   "brightness": "73"
 }
