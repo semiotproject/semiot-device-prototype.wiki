@@ -61,7 +61,8 @@ Below bodies of responses to requests to the given URLs are presented, including
       },
       "hydra:supportedOperation": {
         "hydra:method": "PUT",
-        "hydra:expects": "doc:TempDevice"
+        "hydra:expects": "doc:TempDevice",
+        "hydra:returns": "doc:TempDevice"
       }
     }
   ]
