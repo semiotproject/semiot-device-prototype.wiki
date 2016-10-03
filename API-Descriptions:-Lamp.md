@@ -3,29 +3,20 @@ Below bodies of responses to requests to the given URLs are presented, including
 ## Response to GET `/.well-known/core`
 
 - `/`
-  * `rt` = `coap://1.1.1.1/doc#LampDevice`
-- `/doc`
-  * `rt` = `http://www.w3.org/ns/hydra/core#apiDocumentation`
-- `/lighting`
+  * `rt` = `http://schema.org/EntryPoint`
 
 ## Response to GET `/`
 
 ```
 {
-  "@context": "coap://1.1.1.1/doc#",
+  "@context": "coap://external/doc#",
   "@id": "coap://1.1.1.1/",
   "@type": "doc:LampDevice",
   "rdfs:label": "Lamp",
-  "dcterms:identifier": "e9704afee1cf69a25b38fbc927ed7da9f0c23ac2"
+  "dcterms:identifier": "e9704"
   "schema:location": {
     "@type": "schema:Place",
     "rdfs:label": "1010"
-  },
-  "semiot:supportedProcess": "/lighting",
-  "hydra:supportedOperation": {
-    "hydra:method": "PUT",
-    "expects": "doc:LampDevice",
-    "returns": "doc:LampDevice"
   }
 }
 ```
@@ -48,22 +39,19 @@ Below bodies of responses to requests to the given URLs are presented, including
 ```
 {
   "@context": {
-    "doc": "coap://1.1.1.1/doc#",
+    "doc": "coap://external/doc#",
     "ssn": "http://purl.oclc.org/NET/ssnx/ssn#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "dcterms": "http://purl.org/dc/terms/",
     "semiot": "https://w3id.org/semiot/ontologies/semiot#",
-    "semiot-command": "https://w3id.org/semiot/ontologies/semiot/command#",
     "hydra": "http://www.w3.org/ns/hydra/core#"
   },
-  "@id": "apidoc:ApiDocumentation",
+  "@id": "doc:ApiDocumentation",
   "@type": "hydra:ApiDocumentation",
-  "hydra:entrypoint": "coap://1.1.1.1/",
   "hydra:supportedClass": [
     {
       "@id": "doc:LampDevice",
-      "@type": "ssn:Device",
-      "semiot:hasPrototype": "http://example.com/prototypes/LampDevice",
+      "rdfs:subClassOf": "ssn:Device",
       "hydra:supportedProperty": {
         "hydra:property": "schema:location",
         "hydra:writable": "true"
