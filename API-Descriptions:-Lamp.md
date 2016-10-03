@@ -44,7 +44,6 @@ Below bodies of responses to requests to the given URLs are presented, including
     "ssn": "http://purl.oclc.org/NET/ssnx/ssn#",
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "dcterms": "http://purl.org/dc/terms/",
-    "semiot": "https://w3id.org/semiot/ontologies/semiot#",
     "hydra": "http://www.w3.org/ns/hydra/core#"
   },
   "@id": "http://external/doc#ApiDocumentation",
