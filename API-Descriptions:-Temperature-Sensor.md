@@ -4,7 +4,6 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 - `/`
   * `rt` = `http://schema.org/EntryPoint`
-- `/sensetemp`
 
 ## Response to GET `/`
 
