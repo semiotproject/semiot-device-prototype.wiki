@@ -39,22 +39,33 @@ Below bodies of responses to requests to the given URLs are presented, including
   },
   "@id": "doc:ApiDocumentation",
   "@type": "hydra:ApiDocumentation",
-  "hydra:entrypoint": "coap://1.1.1.1/",
   "hydra:supportedClass": [
     {
       "@id": "doc:TempDevice",
       "@type": "ssn:Device",
-      "semiot:hasPrototype": "http://example.com/prototypes/TempDevice",
       "hydra:supportedProperty": {
         "hydra:property": "schema:location",
         "hydra:writable": "true"
       }
     },
     {
-      "@id": "doc:latestProcessOutput",
+      "@id": "doc:temperature",
       "@type": "hydra:Link",
-      "rdfs:domain": "semiot:Process",
-      "rdfs:range": "semiot:ProcessOutput"
+      "rdfs:domain": "doc:TempDevice",
+      "rdfs:range": {
+        "@id": "doc:TemperatureObservation",
+        "@type": "ssn:Observation",
+        "rdfs:label": "Temperature (C)",
+        "hydra:supportedProperty": {
+          "hydra:property": "ssn:hasValue",
+        }
+      }
+    },
+    {
+      "@id": "ssn:hasValue",
+      "@type": "hydra:Link",
+      "rdfs:domain": "ssn:Observation",
+      "rdfs:range": "schema:QuantitativeValue"
     }
   ]
 }
