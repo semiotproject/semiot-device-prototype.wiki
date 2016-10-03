@@ -13,11 +13,12 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@id": "coap://1.1.1.1/",
   "@type": "doc:LampDevice",
   "rdfs:label": "Lamp",
-  "dcterms:identifier": "e9704"
+  "dcterms:identifier": "e9704",
   "schema:location": {
     "@type": "schema:Place",
     "rdfs:label": "1010"
-  }
+  },
+  "schema:potentialAction": "/shine"
 }
 ```
 
@@ -34,7 +35,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 }
 ```
 
-## Response to GET `/doc`
+## Response to GET `http://external/doc`
 
 ```
 {
@@ -68,6 +69,67 @@ Below bodies of responses to requests to the given URLs are presented, including
         "hydra:returns": "doc:LampDevice"
       }
     }
+  ],
+  "schema:potentialAction": [
+    {      
+      "@id": "doc:TurnOn",
+      "schema:actionStatus": "schema:PotentialActionStatus",
+      "rdfs:label": "Turn on lamp",
+      "brightness-input": {
+        "@type": "PropertyValueSpecification",
+        "rdfs:label": "Brightness",
+        "valueRequired": "false",
+        "defaultValue": "50",
+        "minValue": "0",
+        "maxValue": "100"
+      },
+      "brightness-output": {
+        "@type": "PropertyValueSpecification",
+        "rdfs:label": "Brightness",
+        "valueRequired": "true"
+      }
+    },
+    {
+      "@id": "doc:TurnOff",
+      "schema:actionStatus": "schema:PotentialActionStatus",
+      "rdfs:label": "Turn off lamp"      
+    }
   ]
+}
+```
+
+## Response to GET `/shine`
+
+```
+{
+  "@context": "coap://external/doc#",
+  "@type": "doc:TurnOff",
+  "actionStatus": "CompletedActionStatus"
+}
+```
+
+```
+{
+  "@context": "coap://external/doc#",
+  "@type": "doc:TurnOn",
+  "actionStatus": "CompletedActionStatus",
+  "brightness": "73"
+}
+```
+
+## PUT Request to `/shine`
+
+```
+{
+  "@context": "coap://external/doc#",
+  "@type": "doc:TurnOff"
+}
+```
+
+```
+{
+  "@context": "coap://external/doc#",
+  "@type": "doc:TurnOn"  
+  "brightness": "73"
 }
 ```
