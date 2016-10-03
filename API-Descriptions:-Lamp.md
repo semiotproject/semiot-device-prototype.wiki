@@ -55,52 +55,19 @@ Below bodies of responses to requests to the given URLs are presented, including
       "hydra:supportedProperty": {
         "hydra:property": "schema:location",
         "hydra:writable": "true",
-        "rdfs:label": "Device location"
+        "rdfs:label": "Location"
       },
       "hydra:supportedProperty": {
         "hydra:property": "rdfs:label",
         "hydra:writable": "false",
-        "rdfs:label": "Device label"
+        "rdfs:label": "Label"
       },
       "hydra:supportedOperation": {
         "hydra:method": "PUT",
-        "hydra:expects": "doc:LampDevice"
+        "hydra:expects": "doc:LampDevice",
+        "hydra:returns": "doc:LampDevice"
       }
-    },
-    {
-      "@id": "doc:latestCommandResult",
-      "@type": "hydra:Link",
-      "rdfs:domain": "semiot:Process",
-      "rdfs:range": "semiot:CommandResult"
     }
   ]
-}
-```
-
-## Response to GET `/lighting`
-
-```
-{
-  "@context": "coap://1.1.1.1/doc#",
-  "@id": "coap://1.1.1.1/lighting",
-  "@type": "http://example.com/prototypes/LampDevice#Lighting",
-  "doc:latestCommandResult": {
-     "@type": "semiot:CommandResult",
-     "semiot:isResultOf": {
-       "@type": "semiot-command:OnCommand"
-     }
-   },
-  "hydra:supportedOperation": {
-    "hydra:method": "POST",
-    "hydra:expects": [
-      {
-        "@type": "semiot-command:OnCommand"
-      },
-      {
-        "@type": "semiot-command:OffCommand"
-      }
-    ],
-    "hydra:returns": "semiot:CommandResult"
-  }
 }
 ```
