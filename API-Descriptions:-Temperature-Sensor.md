@@ -59,12 +59,12 @@ Below bodies of responses to requests to the given URLs are presented, including
       "hydra:supportedProperty": {
         "hydra:property": "schema:location",
         "hydra:writable": "true",
-        "rdfs:label": "Device location"
+        "rdfs:label": "Location"
       },
       "hydra:supportedProperty": {
         "hydra:property": "rdfs:label",
         "hydra:writable": "false",
-        "rdfs:label": "Device label"
+        "rdfs:label": "Label"
       },
       "hydra:supportedProperty": {
         "hydra:property": "doc:temperature",
