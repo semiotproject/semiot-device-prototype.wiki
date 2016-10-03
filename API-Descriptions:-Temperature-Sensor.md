@@ -50,6 +50,10 @@ Below bodies of responses to requests to the given URLs are presented, including
       "hydra:supportedProperty": {
         "hydra:property": "rdfs:label",
         "hydra:writable": "false"
+      },
+      "hydra:supportedOperation": {
+        "hydra:method": "PUT",
+        "hydra:expects": "doc:TempDevice"
       }
     },
     {
