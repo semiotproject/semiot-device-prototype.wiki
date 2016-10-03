@@ -19,10 +19,8 @@ Below bodies of responses to requests to the given URLs are presented, including
     "rdfs:label": "1010"
   },
   "doc:temperature": {
-    "ssn:hasValue": {
-      "schema:value": "15.6",
-      "schema:unitCode": "CEL"
-    }
+    "schema:value": "15.6",
+    "schema:unitCode": "CEL"
   }
 }
 ```
