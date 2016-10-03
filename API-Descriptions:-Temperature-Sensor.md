@@ -72,7 +72,7 @@ Below bodies of responses to requests to the given URLs are presented, including
           "hydra:property": {
             "@id": "ssn:hasValue",
             "rdfs:range": "schema:QuantitativeValue"
-          },
+          }
         }
       }
     }
