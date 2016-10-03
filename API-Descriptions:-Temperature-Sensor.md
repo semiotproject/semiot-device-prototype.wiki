@@ -25,6 +25,19 @@ Below bodies of responses to requests to the given URLs are presented, including
 }
 ```
 
+## PUT Request to `/`
+
+```
+{
+  "@context": "coap://external/doc#",
+  "@type": "doc:TempDevice",
+  "schema:location": {
+    "@type": "schema:Place",
+    "rdfs:label": "301"
+  }
+}
+```
+
 ## Response to GET `http://external/doc`
 
 ```
