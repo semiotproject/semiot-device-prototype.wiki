@@ -83,7 +83,7 @@ Below bodies of responses to requests to the given URLs are presented, including
   ]
 }
 ```
-## GET Request to `/temperatureValue`
+## Response to GET `/temperatureValue`
 
 ```
 {
