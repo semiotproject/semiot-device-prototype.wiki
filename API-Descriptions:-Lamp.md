@@ -18,7 +18,7 @@ Below bodies of responses to requests to the given URLs are presented, including
     "@type": "schema:Place",
     "rdfs:label": "1010"
   },
-  "doc:doesShineAction": "/shine"
+  "doc:shineAction": "/shine"
 }
 ```
 
@@ -75,7 +75,7 @@ Below bodies of responses to requests to the given URLs are presented, including
       }
     },
     {
-      "@id": "doc:doShineAction",
+      "@id": "doc:shineAction",
       "@type": "hydra:Link",
       "rdfs:range": "schema:ControlAction",
       "hydra:supportedOperation": {
@@ -84,18 +84,17 @@ Below bodies of responses to requests to the given URLs are presented, including
       },
       "hydra:supportedOperation": {
         "hydra:method": "POST",
-        "rdfs:label": "Turn on",
         "hydra:expects": "doc:TurnOnAction"
       },
       "hydra:supportedOperation": {
         "hydra:method": "POST",
-        "rdfs:label": "Turn off",
         "hydra:expects": "doc:TurnOffAction"
       }
     },
     {
       "@id": "doc:TurnOnAction",
       "rdfs:subClassOf": "schema:ControlAction",
+      "rdfs:label": "Turn off",
       "hydra:supportedProperty": {
         "@type": "schema:PropertyValueSpecification",
         "hydra:property": "doc:brightness",
@@ -108,7 +107,8 @@ Below bodies of responses to requests to the given URLs are presented, including
     },
     {
       "@id": "doc:TurnOffAction",
-      "rdfs:subClassOf": "schema:ControlAction"
+      "rdfs:subClassOf": "schema:ControlAction",
+      "rdfs:label": "Turn on"
     }
   ]
 }
