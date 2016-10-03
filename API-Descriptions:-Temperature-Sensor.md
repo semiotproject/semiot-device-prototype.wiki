@@ -66,16 +66,19 @@ Below bodies of responses to requests to the given URLs are presented, including
         "hydra:writable": "false",
         "rdfs:label": "Label"
       },
-      "hydra:supportedProperty": {
-        "hydra:property": "doc:temperature",
-        "hydra:writable": "false",
-        "rdfs:label": "Temperature (C)",
-        "rdfs:range": "schema:QuantitativeValue"
-      },
       "hydra:supportedOperation": {
         "hydra:method": "PUT",
         "hydra:expects": "doc:TempDevice",
         "hydra:returns": "doc:TempDevice"
+      }
+    },
+    {
+      "@id": "doc:temperature",
+      "@type": "hydra:Link",
+      "rdfs:range": {
+        "@id": "doc:TemperatureObservation",
+        "rdfs:subClassOf": "schema:QuantitativeValue",
+        "rdfs:label": "Temperature (C)"
       }
     }
   ]
