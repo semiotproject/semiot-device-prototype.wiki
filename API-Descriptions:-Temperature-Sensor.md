@@ -3,9 +3,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 ## Response to GET `/.well-known/core`
 
 - `/`
-  * `rt` = `coap://1.1.1.1/doc#TempDevice`
-- `/doc`
-  * `rt` = `http://www.w3.org/ns/hydra/core#apiDocumentation`
+  * `rt` = `http://schema.org/EntryPoint`
 - `/sensetemp`
 
 ## Response to GET `/`
