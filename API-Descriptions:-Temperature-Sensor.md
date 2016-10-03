@@ -71,10 +71,8 @@ Below bodies of responses to requests to the given URLs are presented, including
         "hydra:supportedProperty": {
           "hydra:property": {
             "@id": "ssn:hasValue",
-            "@type": "hydra:Link",
-              "rdfs:domain": "ssn:Observation",
-              "rdfs:range": "schema:QuantitativeValue"
-            },
+            "rdfs:range": "schema:QuantitativeValue"
+          },
         }
       }
     }
