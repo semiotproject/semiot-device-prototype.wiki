@@ -4,6 +4,8 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 - `/`
   * `rt` = `http://schema.org/EntryPoint`
+- `/temperatureValue`
+  * `rt` = `http://external/doc#TemperatureObservation`
 
 ## Response to GET `/`
 
@@ -18,10 +20,7 @@ Below bodies of responses to requests to the given URLs are presented, including
     "@type": "schema:Place",
     "rdfs:label": "1010"
   },
-  "doc:temperature": {
-    "schema:value": "15.6",
-    "schema:unitCode": "CEL"
-  }
+  "doc:temperature": "/temperatureValue"
 }
 ```
 
@@ -82,5 +81,15 @@ Below bodies of responses to requests to the given URLs are presented, including
       }
     }
   ]
+}
+```
+## GET Request to `/temperatureValue`
+
+```
+{
+  "@context": "coap://external/doc#",
+  "@type": "doc:TemperatureObservation",
+  "schema:value": "15.6",
+  "schema:unitCode": "CEL"
 }
 ```
