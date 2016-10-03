@@ -88,7 +88,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 ```
 {
   "@context": "coap://external/doc#",
-  "@type": "doc:TemperatureObservation",
+  "@type": "doc:TemperatureValue",
   "schema:value": "15.6",
   "schema:unitCode": "CEL"
 }
