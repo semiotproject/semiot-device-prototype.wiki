@@ -42,7 +42,8 @@ Below bodies of responses to requests to the given URLs are presented, including
   "hydra:supportedClass": [
     {
       "@id": "doc:TempDevice",
-      "@type": "ssn:Device",
+      "@type": "hydra:Resource",
+      "rdfs:subClassOf": "ssn:Device",
       "hydra:supportedProperty": {
         "hydra:property": "schema:location",
         "hydra:writable": "true"
