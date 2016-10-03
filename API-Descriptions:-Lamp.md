@@ -25,7 +25,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 ```
 {
-  "@context": "coap://1.1.1.1/doc#",
+  "@context": "coap://external/doc#",
   "@type": "doc:LampDevice",
   "schema:location": {
     "@type": "schema:Place",
