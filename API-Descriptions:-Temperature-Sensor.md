@@ -10,12 +10,11 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 ```
 {
-  "@context": "coap://1.1.1.1/doc#",
+  "@context": "http://external/doc#",
   "@id": "coap://1.1.1.1/",
   "@type": "coap://1.1.1.1/doc#TempDevice",
-  "dcterms:identifier": "e9704afee1cf69a25b38fbc927ed7da9f0c23ac2",
+  "dcterms:identifier": "e9704",
   "rdfs:label": "Temperature Device",
-  "semiot:supportedProcess": "coap://1.1.1.1/sensetemp",
   "schema:location": {
     "@type": "schema:Place",
     "rdfs:label": "1010"
