@@ -48,11 +48,13 @@ Below bodies of responses to requests to the given URLs are presented, including
       "rdfs:subClassOf": "ssn:Device",
       "hydra:supportedProperty": {
         "hydra:property": "schema:location",
-        "hydra:writable": "true"
+        "hydra:writable": "true",
+        "rdfs:label": "Device location"
       },
       "hydra:supportedProperty": {
         "hydra:property": "rdfs:label",
-        "hydra:writable": "false"
+        "hydra:writable": "false",
+        "rdfs:label": "Device label"
       },
       "hydra:supportedOperation": {
         "hydra:method": "PUT",
