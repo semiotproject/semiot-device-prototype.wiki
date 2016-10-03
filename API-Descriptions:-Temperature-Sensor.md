@@ -67,15 +67,14 @@ Below bodies of responses to requests to the given URLs are presented, including
         "rdfs:subClassOf": "ssn:Observation",
         "rdfs:label": "Temperature (C)",
         "hydra:supportedProperty": {
-          "hydra:property": "ssn:hasValue",
+          "hydra:property": {
+            "@id": "ssn:hasValue",
+            "@type": "hydra:Link",
+              "rdfs:domain": "ssn:Observation",
+              "rdfs:range": "schema:QuantitativeValue"
+            },
         }
       }
-    },
-    {
-      "@id": "ssn:hasValue",
-      "@type": "hydra:Link",
-      "rdfs:domain": "ssn:Observation",
-      "rdfs:range": "schema:QuantitativeValue"
     }
   ]
 }
