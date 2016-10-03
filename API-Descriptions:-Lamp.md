@@ -12,13 +12,13 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@context": "http://external/doc#",
   "@id": "coap://1.1.1.1/",
   "@type": "doc:LampDevice",
-  "rdfs:label": "Lamp",
+  "rdfs:label": "Lamp #1010",
   "dcterms:identifier": "e9704",
   "schema:location": {
     "@type": "schema:Place",
     "rdfs:label": "1010"
   },
-  "schema:potentialAction": "/shine"
+  "doc:doesShineAction": "/shine"
 }
 ```
 
@@ -66,32 +66,49 @@ Below bodies of responses to requests to the given URLs are presented, including
         "hydra:method": "PUT",
         "hydra:expects": "doc:LampDevice",
         "hydra:returns": "doc:LampDevice"
-      }
-    }
-  ],
-  "schema:potentialAction": [
-    {      
-      "@id": "doc:TurnOn",
-      "schema:actionStatus": "schema:PotentialActionStatus",
-      "rdfs:label": "Turn on lamp",
-      "brightness-input": {
-        "@type": "PropertyValueSpecification",
-        "rdfs:label": "Brightness",
-        "valueRequired": "false",
-        "defaultValue": "50",
-        "minValue": "0",
-        "maxValue": "100"
       },
-      "brightness-output": {
-        "@type": "PropertyValueSpecification",
-        "rdfs:label": "Brightness",
-        "valueRequired": "true"
+      "hydra:supportedOperation": {
+        "@type": "schema:ControlAction",
+        "hydra:method": "POST",
+        "rdfs:label": "Turn on",
+        ""
       }
     },
     {
-      "@id": "doc:TurnOff",
-      "schema:actionStatus": "schema:PotentialActionStatus",
-      "rdfs:label": "Turn off lamp"      
+      "@id": "doc:doShineAction",
+      "@type": "hydra:Link",
+      "rdfs:range": "schema:ControlAction",
+      "hydra:supportedOperation": {
+        "hydra:method": "GET",
+        "hydra:returns": "schema:ControlAction"
+      },
+      "hydra:supportedOperation": {
+        "hydra:method": "POST",
+        "rdfs:label": "Turn on",
+        "hydra:expects": "doc:TurnOnAction"
+      },
+      "hydra:supportedOperation": {
+        "hydra:method": "POST",
+        "rdfs:label": "Turn off",
+        "hydra:expects": "doc:TurnOffAction"
+      }
+    },
+    {
+      "@id": "doc:TurnOnAction",
+      "rdfs:subClassOf": "schema:ControlAction",
+      "hydra:supportedProperty": {
+        "@type": "schema:PropertyValueSpecification",
+        "hydra:property": "doc:brightness",
+        "rdfs:label": "Brightness",
+        "schema:valueRequired": "false",
+        "schema:defaultValue": "50",
+        "schema:minValue": "0",
+        "schema:maxValue": "100"
+      }
+    },
+    {
+      "@id": "doc:TurnOffAction",
+      "rdfs:subClassOf": "schema:ControlAction"
     }
   ]
 }
@@ -103,7 +120,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 {
   "@context": "http://external/doc#",
   "@type": "doc:TurnOff",
-  "actionStatus": "CompletedActionStatus"
+  "schema:actionStatus": "schema:CompletedActionStatus"
 }
 ```
 
@@ -111,8 +128,8 @@ Below bodies of responses to requests to the given URLs are presented, including
 {
   "@context": "http://external/doc#",
   "@type": "doc:TurnOn",
-  "actionStatus": "CompletedActionStatus",
-  "brightness": "73"
+  "schema:actionStatus": "schema:CompletedActionStatus",
+  "doc:brightness": "73"
 }
 ```
 
@@ -121,14 +138,14 @@ Below bodies of responses to requests to the given URLs are presented, including
 ```
 {
   "@context": "http://external/doc#",
-  "@type": "doc:TurnOff"
+  "@type": "doc:TurnOffAction"
 }
 ```
 
 ```
 {
   "@context": "http://external/doc#",
-  "@type": "doc:TurnOn"  
-  "brightness": "73"
+  "@type": "doc:TurnOnAction"  
+  "doc:brightness": "73"
 }
 ```
