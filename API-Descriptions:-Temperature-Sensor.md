@@ -42,7 +42,7 @@ Below bodies of responses to requests to the given URLs are presented, including
   "hydra:supportedClass": [
     {
       "@id": "doc:TempDevice",
-      "@type": "hydra:Resource",
+      "@type": "hydra:Class",
       "rdfs:subClassOf": "ssn:Device",
       "hydra:supportedProperty": {
         "hydra:property": "schema:location",
