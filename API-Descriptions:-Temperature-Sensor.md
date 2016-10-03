@@ -5,7 +5,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 - `/`
   * `rt` = `http://schema.org/EntryPoint`
 - `/temperatureValue`
-  * `rt` = `http://external/doc#TemperatureObservation`
+  * `rt` = `http://external/doc#TemperatureValue`
 
 ## Response to GET `/`
 
@@ -75,7 +75,7 @@ Below bodies of responses to requests to the given URLs are presented, including
       "@id": "doc:temperature",
       "@type": "hydra:Link",
       "rdfs:range": {
-        "@id": "doc:TemperatureObservation",
+        "@id": "doc:TemperatureValue",
         "rdfs:subClassOf": "schema:QuantitativeValue",
         "rdfs:label": "Temperature (C)"
       }
