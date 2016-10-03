@@ -49,7 +49,7 @@ Below bodies of responses to requests to the given URLs are presented, including
     "hydra": "http://www.w3.org/ns/hydra/core#",
     "schema": "http://schema.org/"
   },
-  "@id": "doc:ApiDocumentation",
+  "@id": "http://external/doc#ApiDocumentation",
   "@type": "hydra:ApiDocumentation",
   "hydra:supportedClass": [
     {
