@@ -94,7 +94,7 @@ Below bodies of responses to requests to the given URLs are presented, including
     {
       "@id": "doc:TurnOnAction",
       "rdfs:subClassOf": "schema:ControlAction",
-      "rdfs:label": "Turn off",
+      "rdfs:label": "Turn on",
       "hydra:supportedProperty": {
         "@type": "schema:PropertyValueSpecification",
         "hydra:property": "doc:brightness",
@@ -108,7 +108,7 @@ Below bodies of responses to requests to the given URLs are presented, including
     {
       "@id": "doc:TurnOffAction",
       "rdfs:subClassOf": "schema:ControlAction",
-      "rdfs:label": "Turn on"
+      "rdfs:label": "Turn off"
     }
   ]
 }
