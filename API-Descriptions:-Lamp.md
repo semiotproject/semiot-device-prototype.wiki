@@ -70,8 +70,7 @@ Below bodies of responses to requests to the given URLs are presented, including
       "hydra:supportedOperation": {
         "@type": "schema:ControlAction",
         "hydra:method": "POST",
-        "rdfs:label": "Turn on",
-        ""
+        "rdfs:label": "Turn on"
       }
     },
     {
