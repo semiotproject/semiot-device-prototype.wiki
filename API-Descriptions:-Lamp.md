@@ -144,7 +144,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 ```
 {
   "@context": "http://external/doc#",
-  "@type": "doc:TurnOnAction"  
+  "@type": "doc:TurnOnAction",
   "doc:brightness": "73"
 }
 ```
