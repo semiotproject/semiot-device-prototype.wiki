@@ -13,14 +13,14 @@ Below bodies of responses to requests to the given URLs are presented, including
 {
   "@context": "http://external/doc#",
   "@id": "coap://1.1.1.1/",
-  "@type": "http://external/doc#TempDevice",
-  "dcterms:identifier": "e9704",
-  "rdfs:label": "Temperature Device",
-  "schema:location": {
-    "@type": "schema:Place",
-    "rdfs:label": "1010"
+  "@type": "TempDevice",
+  "identifier": "e9704",
+  "label": "Temperature Device",
+  "location": {
+    "@type": "Place",
+    "label": "1010"
   },
-  "doc:temperature": "/temperatureValue"
+  "temperature": "/temperatureValue"
 }
 ```
 
