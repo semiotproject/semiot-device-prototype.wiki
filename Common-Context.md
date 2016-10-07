@@ -8,8 +8,10 @@ Common Context is available on `https://w3id.org/semiot/device/commoncontext#`. 
     "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
     "dcterms": "http://purl.org/dc/terms/",
     "hydra": "http://www.w3.org/ns/hydra/core#",
+
     "ApiDocumentation": "hydra:ApiDocumentation",
     "Link": "hydra:Link",
+    "Device": "ssn:Device",
     "supportedClass": "hydra:supportedClass",
     "supportedProperty": "hydra:supportedProperty",
     "supportedOperation": "hydra:supportedOperation",
@@ -21,6 +23,7 @@ Common Context is available on `https://w3id.org/semiot/device/commoncontext#`. 
     "label": "rdfs:label",
     "subClassOf": "rdfs:subClassOf"
     "range": "rdfs:range"
+    "identifier": "dcterms:identifier"
   }
 }
 ```
