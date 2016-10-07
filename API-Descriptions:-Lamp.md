@@ -1,14 +1,14 @@
 Below bodies of responses to requests to the given URLs are presented, including the .well-known/core URL.
 
+# API Documentation
+
 ## Response to GET `http://external/doc`
 
 ```
 {
   "@context": [
     "https://w3id.org/semiot/device/commoncontext#",
-    {
-      "doc": "http://external/doc#"
-    }
+    { "doc": "http://external/doc#" }
   ],
   "@id": "doc:ApiDocumentation",
   "@type": "ApiDocumentation",
@@ -16,16 +16,16 @@ Below bodies of responses to requests to the given URLs are presented, including
     {
       "@id": "doc:LampDevice",
       "subClassOf": "Device",
-      "supportedProperty": {
+      "supportedProperty": [{
         "property": "location",
         "writable": "true",
         "label": { "@value": "Location", "@language": "en" }
       },
-      "supportedProperty": {
+      {
         "property": "label",
         "writable": "false",
         "label": { "@value": "Label", "@language": "en" }
-      },
+      }],
       "supportedOperation": {
         "method": "PUT",
         "expects": "doc:LampDevice",
@@ -36,18 +36,18 @@ Below bodies of responses to requests to the given URLs are presented, including
       "@id": "doc:shineAction",
       "@type": "Link",
       "range": "ControlAction",
-      "supportedOperation": {
+      "supportedOperation": [{
         "method": "GET",
         "returns": "ControlAction"
       },
-      "supportedOperation": {
+      {
         "method": "POST",
         "expects": "doc:TurnOnAction"
       },
-      "supportedOperation": {
+      {
         "method": "POST",
         "expects": "doc:TurnOffAction"
-      }
+      }]
     },
     {
       "@id": "doc:TurnOnAction",
@@ -57,7 +57,7 @@ Below bodies of responses to requests to the given URLs are presented, including
         "@type": "PropertyValueSpecification",
         "property": "doc:brightness",
         "label": { "@value": "Brightness", "@language": "en" },
-        "valueRequired": "false",
+        "valueRequired": false,
         "defaultValue": 50.0,
         "minValue": 0.0,
         "maxValue": 100.0
@@ -67,6 +67,42 @@ Below bodies of responses to requests to the given URLs are presented, including
       "@id": "doc:TurnOffAction",
       "subClassOf": "ControlAction",
       "label": { "@value": "Turn off", "@language": "en" }
+    },
+    {
+      "@id": "doc:LampConfiguration",
+      "subClassOf": "DeviceConfiguration",
+      "supportedProperty": [
+        {
+          "label": "Wi-Fi Name",
+          "property": "doc:wifiName",
+          "valueRequired": true,
+          "writable": true
+        },
+        {
+          "label": "Wi-Fi Password",
+          "property": "doc:wifiPassword",
+          "valueRequired": true,
+          "writable": true
+        },
+        {
+          "label": "Auth username",
+          "property": "doc:username",
+          "valueRequired": true,
+          "writable": true
+        },
+        {
+          "label": "Auth password",
+          "property": "doc:password",
+          "valueRequired": true,
+          "writable": true
+        },
+        {
+          "label": "Device Name",
+          "property": "doc:deviceName",
+          "valueRequired": true,
+          "writable": true
+        }
+      ]
     }
   ]
 }
@@ -147,5 +183,17 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 # Configuration API
 
+## Response to GET `/config`
+
 ```
+{
+  "@context": "http://external/doc#",
+  "@id": "/config",
+  "@type": "Configuration",
+  "wifiName": "ISST",
+  "wifiPassword": "ISSTpassword",
+  "username": "superuser",
+  "password": "strongpass",
+  "deviceName": "My Device"
+}
 ```
