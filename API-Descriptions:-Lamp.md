@@ -14,8 +14,8 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@type": "LampDevice",
   "label": "Lamp #1010",
   "identifier": "e9704",
-  "schema:location": {
-    "@type": "schema:Place",
+  "location": {
+    "@type": "Place",
     "label": "1010"
   },
   "shineAction": "/shine"
@@ -28,8 +28,8 @@ Below bodies of responses to requests to the given URLs are presented, including
 {
   "@context": "http://external/doc#",
   "@type": "LampDevice",
-  "schema:location": {
-    "@type": "schema:Place",
+  "location": {
+    "@type": "Place",
     "label": "301"
   }
 }
@@ -39,15 +39,20 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 ```
 {
-  "@context": "https://w3id.org/semiot/device/commoncontext#",
-  "@id": "http://external/doc#ApiDocumentation",
+  "@context": [
+    "https://w3id.org/semiot/device/commoncontext#",
+    {
+      "doc": "http://external/doc#"
+    }
+  ],
+  "@id": "doc:ApiDocumentation",
   "@type": "ApiDocumentation",
   "supportedClass": [
     {
-      "@id": "http://external/doc#LampDevice",
+      "@id": "doc:LampDevice",
       "subClassOf": "Device",
       "supportedProperty": {
-        "property": "schema:location",
+        "property": "location",
         "writable": "true",
         "label": "Location"
       },
@@ -58,49 +63,49 @@ Below bodies of responses to requests to the given URLs are presented, including
       },
       "supportedOperation": {
         "method": "PUT",
-        "expects": "http://external/doc#LampDevice",
-        "returns": "http://external/doc#LampDevice"
+        "expects": "doc:LampDevice",
+        "returns": "doc:LampDevice"
       },
       "supportedOperation": {
-        "@type": "schema:ControlAction",
+        "@type": "ControlAction",
         "method": "POST",
         "label": "Turn on"
       }
     },
     {
-      "@id": "http://external/doc#shineAction",
+      "@id": "doc:shineAction",
       "@type": "Link",
-      "range": "schema:ControlAction",
+      "range": "ControlAction",
       "supportedOperation": {
         "method": "GET",
-        "returns": "schema:ControlAction"
+        "returns": "ControlAction"
       },
       "supportedOperation": {
         "method": "POST",
-        "expects": "http://external/doc#TurnOnAction"
+        "expects": "doc:TurnOnAction"
       },
       "supportedOperation": {
         "method": "POST",
-        "expects": "http://external/doc#TurnOffAction"
+        "expects": "doc:TurnOffAction"
       }
     },
     {
-      "@id": "http://external/doc#TurnOnAction",
-      "subClassOf": "schema:ControlAction",
+      "@id": "doc:TurnOnAction",
+      "subClassOf": "ControlAction",
       "label": "Turn on",
       "supportedProperty": {
-        "@type": "schema:PropertyValueSpecification",
-        "property": "http://external/doc#brightness",
+        "@type": "PropertyValueSpecification",
+        "property": "doc:brightness",
         "label": "Brightness",
-        "schema:valueRequired": "false",
-        "schema:defaultValue": "50",
-        "schema:minValue": "0",
-        "schema:maxValue": "100"
+        "valueRequired": "false",
+        "defaultValue": "50",
+        "minValue": "0",
+        "maxValue": "100"
       }
     },
     {
-      "@id": "http://external/doc#TurnOffAction",
-      "subClassOf": "schema:ControlAction",
+      "@id": "doc:TurnOffAction",
+      "subClassOf": "ControlAction",
       "label": "Turn off"
     }
   ]
@@ -113,7 +118,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 {
   "@context": "http://external/doc#",
   "@type": "TurnOff",
-  "schema:actionStatus": "schema:CompletedActionStatus"
+  "actionStatus": "CompletedActionStatus"
 }
 ```
 
@@ -121,7 +126,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 {
   "@context": "http://external/doc#",
   "@type": "TurnOn",
-  "schema:actionStatus": "schema:CompletedActionStatus",
+  "actionStatus": "CompletedActionStatus",
   "brightness": 73
 }
 ```
