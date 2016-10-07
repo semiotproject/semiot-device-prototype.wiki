@@ -15,7 +15,7 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@id": "coap://1.1.1.1/",
   "@type": "TempDevice",
   "identifier": "e9704",
-  "label": "Temperature Device",
+  "label": { "@value": "Temperature Device", "@language": "en" },
   "location": {
     "@type": "Place",
     "label": "1010"
