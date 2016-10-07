@@ -16,6 +16,10 @@ Common Context is available on `https://w3id.org/semiot/device/commoncontext#`. 
       "range": "rdfs:range"
       "identifier": "dcterms:identifier"
     }
-  ]
+  ],
+  {
+    "@id": "DeviceConfiguration",
+    "@type": "hydra:Class"
+  }
 }
 ```
