@@ -30,9 +30,9 @@ Below bodies of responses to requests to the given URLs are presented, including
 {
   "@context": "coap://external/doc#",
   "@type": "doc:TempDevice",
-  "schema:location": {
-    "@type": "schema:Place",
-    "rdfs:label": "301"
+  "location": {
+    "@type": "Place",
+    "label": "301"
   }
 }
 ```
@@ -41,43 +41,39 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 ```
 {
-  "@context": {
-    "doc": "http://external/doc#",
-    "ssn": "http://purl.oclc.org/NET/ssnx/ssn#",
-    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
-    "dcterms": "http://purl.org/dc/terms/",
-    "hydra": "http://www.w3.org/ns/hydra/core#",
-    "schema": "http://schema.org/"
-  },
-  "@id": "http://external/doc#ApiDocumentation",
-  "@type": "hydra:ApiDocumentation",
-  "hydra:supportedClass": [
+  "@context": [
+    "https://w3id.org/semiot/device/commoncontext#",
+    { "doc": "http://external/doc#" }
+  ],
+  "@id": "doc:ApiDocumentation",
+  "@type": "ApiDocumentation",
+  "supportedClass": [
     {
       "@id": "doc:TempDevice",
-      "rdfs:subClassOf": "ssn:Device",
-      "hydra:supportedProperty": {
-        "hydra:property": "schema:location",
-        "hydra:writable": "true",
-        "rdfs:label": "Location"
+      "subClassOf": "Device",
+      "supportedProperty": {
+        "property": "location",
+        "writable": "true",
+        "label": "Location"
       },
-      "hydra:supportedProperty": {
-        "hydra:property": "rdfs:label",
-        "hydra:writable": "false",
-        "rdfs:label": "Label"
+      "supportedProperty": {
+        "property": "label",
+        "writable": "false",
+        "label": "Label"
       },
-      "hydra:supportedOperation": {
-        "hydra:method": "PUT",
-        "hydra:expects": "doc:TempDevice",
-        "hydra:returns": "doc:TempDevice"
+      "supportedOperation": {
+        "method": "PUT",
+        "expects": "doc:TempDevice",
+        "returns": "doc:TempDevice"
       }
     },
     {
       "@id": "doc:temperature",
-      "@type": "hydra:Link",
-      "rdfs:range": {
+      "@type": "Link",
+      "range": {
         "@id": "doc:TemperatureValue",
-        "rdfs:subClassOf": "schema:QuantitativeValue",
-        "rdfs:label": "Temperature (C)"
+        "subClassOf": "QuantitativeValue",
+        "label": "Temperature (C)"
       }
     }
   ]
@@ -89,7 +85,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 {
   "@context": "coap://external/doc#",
   "@type": "doc:TemperatureValue",
-  "schema:value": "15.6",
-  "schema:unitCode": "CEL"
+  "value": "15.6",
+  "unitCode": "CEL"
 }
 ```
