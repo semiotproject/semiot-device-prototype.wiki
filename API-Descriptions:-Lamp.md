@@ -13,7 +13,7 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@id": "coap://1.1.1.1/",
   "@type": "LampDevice",
   "label": "Lamp #1010",
-  "dcterms:identifier": "e9704",
+  "identifier": "e9704",
   "schema:location": {
     "@type": "schema:Place",
     "label": "1010"
@@ -45,7 +45,7 @@ Below bodies of responses to requests to the given URLs are presented, including
   "supportedClass": [
     {
       "@id": "http://external/doc#LampDevice",
-      "subClassOf": "ssn:Device",
+      "subClassOf": "Device",
       "supportedProperty": {
         "property": "schema:location",
         "writable": "true",
@@ -58,8 +58,8 @@ Below bodies of responses to requests to the given URLs are presented, including
       },
       "supportedOperation": {
         "method": "PUT",
-        "expects": "doc:LampDevice",
-        "returns": "doc:LampDevice"
+        "expects": "http://external/doc#LampDevice",
+        "returns": "http://external/doc#LampDevice"
       },
       "supportedOperation": {
         "@type": "schema:ControlAction",
@@ -77,7 +77,7 @@ Below bodies of responses to requests to the given URLs are presented, including
       },
       "supportedOperation": {
         "method": "POST",
-        "expects": "doc:TurnOnAction"
+        "expects": "http://external/doc#TurnOnAction"
       },
       "supportedOperation": {
         "method": "POST",
