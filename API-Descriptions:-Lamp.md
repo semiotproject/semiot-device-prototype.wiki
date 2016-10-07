@@ -1,40 +1,5 @@
 Below bodies of responses to requests to the given URLs are presented, including the .well-known/core URL.
 
-## Response to GET `/.well-known/core`
-
-- `/`
-  * `rt` = `http://schema.org/EntryPoint`
-
-## Response to GET `/`
-
-```
-{
-  "@context": "http://external/doc#",
-  "@id": "coap://1.1.1.1/",
-  "@type": "LampDevice",
-  "label": { "@value": "Lamp #1010", "@language": "en" }
-  "identifier": "e9704",
-  "location": {
-    "@type": "Place",
-    "label": "1010"
-  },
-  "shineAction": "/shine"
-}
-```
-
-## PUT Request to `/`
-
-```
-{
-  "@context": "http://external/doc#",
-  "@type": "LampDevice",
-  "location": {
-    "@type": "Place",
-    "label": "301"
-  }
-}
-```
-
 ## Response to GET `http://external/doc`
 
 ```
@@ -107,6 +72,43 @@ Below bodies of responses to requests to the given URLs are presented, including
 }
 ```
 
+# Public API
+
+## Response to GET `/.well-known/core`
+
+- `/`
+  * `rt` = `http://schema.org/EntryPoint`
+
+## Response to GET `/`
+
+```
+{
+  "@context": "http://external/doc#",
+  "@id": "coap://1.1.1.1/",
+  "@type": "LampDevice",
+  "label": { "@value": "Lamp #1010", "@language": "en" }
+  "identifier": "e9704",
+  "location": {
+    "@type": "Place",
+    "label": "1010"
+  },
+  "shineAction": "/shine"
+}
+```
+
+## PUT Request to `/`
+
+```
+{
+  "@context": "http://external/doc#",
+  "@type": "LampDevice",
+  "location": {
+    "@type": "Place",
+    "label": "301"
+  }
+}
+```
+
 ## Response to GET `/shine`
 
 ```
@@ -141,4 +143,9 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@type": "TurnOnAction",
   "brightness": 73
 }
+```
+
+# Configuration API
+
+```
 ```
