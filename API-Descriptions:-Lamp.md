@@ -12,7 +12,7 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@context": "http://external/doc#",
   "@id": "coap://1.1.1.1/",
   "@type": "LampDevice",
-  "label": "Lamp #1010",
+  "label": { "@value": "Lamp #1010", "@language": "en" }
   "identifier": "e9704",
   "location": {
     "@type": "Place",
@@ -54,22 +54,17 @@ Below bodies of responses to requests to the given URLs are presented, including
       "supportedProperty": {
         "property": "location",
         "writable": "true",
-        "label": "Location"
+        "label": { "@value": "Location", "@language": "en" }
       },
       "supportedProperty": {
         "property": "label",
         "writable": "false",
-        "label": "Label"
+        "label": { "@value": "Label", "@language": "en" }
       },
       "supportedOperation": {
         "method": "PUT",
         "expects": "doc:LampDevice",
         "returns": "doc:LampDevice"
-      },
-      "supportedOperation": {
-        "@type": "ControlAction",
-        "method": "POST",
-        "label": "Turn on"
       }
     },
     {
@@ -92,21 +87,21 @@ Below bodies of responses to requests to the given URLs are presented, including
     {
       "@id": "doc:TurnOnAction",
       "subClassOf": "ControlAction",
-      "label": "Turn on",
+      "label": { "@value": "Turn on", "@language": "en" },
       "supportedProperty": {
         "@type": "PropertyValueSpecification",
         "property": "doc:brightness",
-        "label": "Brightness",
+        "label": { "@value": "Brightness", "@language": "en" },
         "valueRequired": "false",
-        "defaultValue": "50",
-        "minValue": "0",
-        "maxValue": "100"
+        "defaultValue": 50.0,
+        "minValue": 0.0,
+        "maxValue": 100.0
       }
     },
     {
       "@id": "doc:TurnOffAction",
       "subClassOf": "ControlAction",
-      "label": "Turn off"
+      "label": { "@value": "Turn off", "@language": "en" }
     }
   ]
 }
