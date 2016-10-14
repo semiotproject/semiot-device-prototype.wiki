@@ -1,4 +1,4 @@
-Below bodies of responses to requests to the given URLs are presented, including the .well-known/core URL.
+Below bodies of responses to requests to the given URLs are presented, including the `.well-known/core` URL.
 
 # API Documentation
 
