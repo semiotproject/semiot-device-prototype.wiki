@@ -18,7 +18,7 @@
   "@type": "doc:TemperatureValue",
   "value": "15.6",
   "unitCode": "CEL",
-  "": {
+  "systemInfo": {
     "@type": "doc:TempDevice",
     "identifier": "1231",
     "label": "Label",
