@@ -106,6 +106,8 @@ Below bodies of responses to requests to the given URLs are presented, including
   "username": "superuser",
   "password": "strongpass",
   "deviceName": "My Device",
-  "observationServer": "172.1.172.2/temperatureObservation"
+  "observationHost": "172.1.172.2"
+  "observationPort": "5683"
+  "observationUri": "/temperatureObservation"
 }
 ```
