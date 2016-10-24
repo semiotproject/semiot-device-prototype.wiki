@@ -96,6 +96,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 
 ## Response to GET /config
 
+```
 {
   "@context": "http://external/doc#",
   "@id": "/config",
@@ -107,3 +108,4 @@ Below bodies of responses to requests to the given URLs are presented, including
   "deviceName": "My Device",
   "observationServer": "172.1.172.2/temperatureObservation"
 }
+```
