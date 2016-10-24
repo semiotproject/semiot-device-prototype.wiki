@@ -89,3 +89,21 @@ Below bodies of responses to requests to the given URLs are presented, including
   "unitCode": "CEL"
 }
 ```
+
+# Configuration API
+
+`observationServer` should be able to handle ACK post requests tp
+
+## Response to GET /config
+
+{
+  "@context": "http://external/doc#",
+  "@id": "/config",
+  "@type": "Configuration",
+  "wifiName": "ISST",
+  "wifiPassword": "ISSTpassword",
+  "username": "superuser",
+  "password": "strongpass",
+  "deviceName": "My Device"
+  "observationServer": "172.1.172.2/"
+}
