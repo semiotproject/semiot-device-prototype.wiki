@@ -104,6 +104,6 @@ Below bodies of responses to requests to the given URLs are presented, including
   "wifiPassword": "ISSTpassword",
   "username": "superuser",
   "password": "strongpass",
-  "deviceName": "My Device"
-  "observationServer": "172.1.172.2/"
+  "deviceName": "My Device",
+  "observationServer": "172.1.172.2/temperatureObservation"
 }
