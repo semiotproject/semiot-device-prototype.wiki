@@ -29,3 +29,5 @@
   }
 }
 ```
+
+reconfiguration possible via switching to config (non-sleeping mode)
