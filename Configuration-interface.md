@@ -14,9 +14,11 @@
   "username": "superuser",
   "password": "strongpass",
   "deviceName": "My Device",
-  "observationHost": "172.1.172.2"
-  "observationPort": "5683"
-  "observationUri": "/temperatureObservation"
+  "observationServer": {
+    "observationHost": "172.1.172.2",
+    "observationPort": "5683",
+    "observationUri": "/temperatureObservation"
+  }
 }
 ```
 
