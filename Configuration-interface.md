@@ -13,7 +13,11 @@
   "wifiPassword": "ISSTpassword",
   "username": "superuser",
   "password": "strongpass",
-  "deviceName": "My Device",
+  "deviceLabel": { "@value": "Temperature Device", "@language": "en" },
+  "location": {
+    "@type": "Place",
+    "label": "1010"
+  },
   "sleepIntervalMs": 1800000,
   "observationServer": {
     "observationHost": "172.1.172.2",
