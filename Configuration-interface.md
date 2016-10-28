@@ -14,6 +14,7 @@
   "username": "superuser",
   "password": "strongpass",
   "deviceName": "My Device",
+  "sleepIntervalMs": 1800000,
   "observationServer": {
     "observationHost": "172.1.172.2",
     "observationPort": "5683",
