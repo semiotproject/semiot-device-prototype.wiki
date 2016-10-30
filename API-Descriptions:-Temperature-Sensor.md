@@ -13,7 +13,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 {
   "@context": "http://external/doc#",
   "@id": "coap://1.1.1.1/",
-  "@type": "TempDevice",
+  "@type": "TemperatureDevice",
   "identifier": "e9704",
   "label": { "@value": "Temperature Device", "@language": "en" },
   "location": {
@@ -29,7 +29,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 ```
 {
   "@context": "coap://external/doc#",
-  "@type": "doc:TempDevice",
+  "@type": "doc:TemperatureDevice",
   "location": {
     "@type": "Place",
     "label": "301"
@@ -49,7 +49,7 @@ Below bodies of responses to requests to the given URLs are presented, including
   "@type": "ApiDocumentation",
   "supportedClass": [
     {
-      "@id": "doc:TempDevice",
+      "@id": "doc:TemperatureDevice",
       "subClassOf": "Device",
       "supportedProperty": {
         "property": "location",
@@ -63,8 +63,8 @@ Below bodies of responses to requests to the given URLs are presented, including
       },
       "supportedOperation": {
         "method": "PUT",
-        "expects": "doc:TempDevice",
-        "returns": "doc:TempDevice"
+        "expects": "doc:TemperatureDevice",
+        "returns": "doc:TemperatureDevice"
       }
     },
     {
