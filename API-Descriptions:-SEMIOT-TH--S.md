@@ -1,3 +1,5 @@
+API descriptions for SEMIOT TH-S device.
+
 ```
 {
   "@context": "https://w3id.org/semiot/device/commoncontext#",
@@ -5,7 +7,7 @@
   "@type": "ApiDocumentation",
   "supportedClass": [
     {
-      "@id": "doc:TempDevice",
+      "@id": "doc:SEMIOTTHSDevice",
       "subClassOf": "Device",
     }
   ]
@@ -19,7 +21,25 @@
   "value": "15.6",
   "unitCode": "CEL",
   "systemInfo": {
-    "@type": "doc:TempDevice",
+    "@type": "doc:SEMIOTTHSDevice",
+    "identifier": "1231",
+    "label": "Label",
+    "location": {
+      "@type": "Place",
+      "label": "1010"
+    }
+  }
+}
+```
+
+```
+{
+  "@context": "http://external/doc#",
+  "@type": "doc:HumidityValue",
+  "value": "85.6",
+  "unitCode": "P1",
+  "systemInfo": {
+    "@type": "doc:SEMIOTTHSDevice",
     "identifier": "1231",
     "label": "Label",
     "location": {
