@@ -18,7 +18,7 @@ Below bodies of responses to requests to the given URLs are presented, including
   "label": { "@value": "Temperature Device", "@language": "en" },
   "location": {
     "@type": "Place",
-    "label": "1010"
+    "label": { "@value": "1010", "@language": "en" }
   },
   "temperature": "/temperatureValue"
 }
