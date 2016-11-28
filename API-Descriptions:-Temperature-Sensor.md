@@ -5,7 +5,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 - `/`
   * `rt` = `http://schema.org/EntryPoint http://external/doc#TemperatureDevice http://purl.oclc.org/NET/ssnx/ssn#Device`
 - `/temperatureValue`
-  * `rt` = `http://external/doc#TemperatureValue`
+  * `rt` = `http://external/doc#TemperatureValue http://schema.org/QuantitativeValue`
 
 ## Response to GET `/`
 
@@ -68,13 +68,14 @@ Below bodies of responses to requests to the given URLs are presented, including
       }
     },
     {
+      "@id": "doc:TemperatureValue",
+      "subClassOf": "QuantitativeValue",
+      "label": "Temperature (C)"
+    },
+    {
       "@id": "doc:temperature",
       "@type": "Link",
-      "range": {
-        "@id": "doc:TemperatureValue",
-        "subClassOf": "QuantitativeValue",
-        "label": "Temperature (C)"
-      }
+      "range": "doc:TemperatureValue"
     }
   ]
 }
