@@ -3,7 +3,7 @@ Below bodies of responses to requests to the given URLs are presented, including
 ## Response to GET `/.well-known/core`
 
 - `/`
-  * `rt` = `http://schema.org/EntryPoint`
+  * `rt` = `http://schema.org/EntryPoint http://external/doc#TemperatureDevice http://purl.oclc.org/NET/ssnx/ssn#Device`
 - `/temperatureValue`
   * `rt` = `http://external/doc#TemperatureValue`
 
